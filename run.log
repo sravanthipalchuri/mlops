@@ -1,0 +1,21 @@
+2026-05-14 18:00:32,958 - INFO - Job started
+2026-05-14 18:00:32,960 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-14 18:00:32,984 - INFO - Rows loaded: 10000
+2026-05-14 18:00:32,986 - INFO - Rolling mean calculated
+2026-05-14 18:00:32,987 - INFO - Signals generated
+2026-05-14 18:00:32,988 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 29, 'seed': 42, 'status': 'success'}
+2026-05-14 18:00:32,988 - INFO - Job completed successfully
+2026-05-14 18:00:44,718 - INFO - Job started
+2026-05-14 18:00:44,720 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-14 18:00:44,742 - INFO - Rows loaded: 10000
+2026-05-14 18:00:44,744 - INFO - Rolling mean calculated
+2026-05-14 18:00:44,745 - INFO - Signals generated
+2026-05-14 18:00:44,746 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 27, 'seed': 42, 'status': 'success'}
+2026-05-14 18:00:44,746 - INFO - Job completed successfully
+2026-05-14 19:36:22,484 - INFO - Job started
+2026-05-14 19:36:22,486 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-14 19:36:22,550 - ERROR - Error occurred
+Traceback (most recent call last):
+  File "/home/rgukt/Desktop/MLOPS/run.py", line 101, in <module>
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close

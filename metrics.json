@@ -1,0 +1,6 @@
+{
+    "version": "v1",
+    "status": "error",
+    "error_message": "Missing required column: close",
+    "latency_ms": 66
+}
